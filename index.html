@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10101b">
+    <meta name="description" content="A little New Year's surprise is waiting.">
+    <title>A New Year Surprise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <div class="stars" aria-hidden="true"></div>
+      <section class="surprise" aria-labelledby="headline">
+        <div class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> A LITTLE MOMENT FOR US</div>
+        <h1 id="headline">Something lovely<br>is just around the corner.</h1>
+        <p class="intro">The new year is nearly here. I made a little something for you.</p>
+
+        <div class="countdown" role="timer" aria-label="Countdown to the start of 2027">
+          <div class="time-unit"><span id="days" class="number">000</span><span class="unit">days</span></div>
+          <span class="separator" aria-hidden="true">:</span>
+          <div class="time-unit"><span id="hours" class="number">00</span><span class="unit">hours</span></div>
+          <span class="separator" aria-hidden="true">:</span>
+          <div class="time-unit"><span id="minutes" class="number">00</span><span class="unit">minutes</span></div>
+          <span class="separator" aria-hidden="true">:</span>
+          <div class="time-unit"><span id="seconds" class="number">00</span><span class="unit">seconds</span></div>
+        </div>
+
+        <p id="message" class="message">Counting down to midnight, your time.</p>
+        <div class="rule" aria-hidden="true"><span>✧</span></div>
+        <p class="signoff">Until then, save me a little midnight kiss.</p>
+      </section>
+      <footer>MADE WITH LOVE &nbsp;·&nbsp; NEW YEAR'S EVE 2026</footer>
+    </main>
+  </body>
+</html>
