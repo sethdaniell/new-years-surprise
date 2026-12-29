@@ -6,16 +6,22 @@ const parts = {
   seconds: document.querySelector("#seconds"),
 };
 const message = document.querySelector("#message");
+const countdownState = document.querySelector("#countdown-state");
+const revealGate = document.querySelector("#reveal-gate");
+const reveal = document.querySelector("#reveal");
+const revealButton = document.querySelector("#reveal-button");
+const revealHeadline = document.querySelector("#reveal-headline");
+let countdownEnded = false;
 
 function updateCountdown() {
   const remaining = target.getTime() - Date.now();
 
   if (remaining <= 0) {
-    Object.values(parts).forEach((part) => {
-      part.textContent = "00";
-    });
-    parts.days.textContent = "000";
-    message.textContent = "It's here. Happy New Year!";
+    if (!countdownEnded) {
+      countdownState.hidden = true;
+      revealGate.hidden = false;
+      countdownEnded = true;
+    }
     return;
   }
 
@@ -25,6 +31,12 @@ function updateCountdown() {
   parts.minutes.textContent = String(Math.floor((seconds % 3600) / 60)).padStart(2, "0");
   parts.seconds.textContent = String(seconds % 60).padStart(2, "0");
 }
+
+revealButton.addEventListener("click", () => {
+  revealGate.hidden = true;
+  reveal.hidden = false;
+  revealHeadline.focus();
+});
 
 updateCountdown();
 setInterval(updateCountdown, 1000);

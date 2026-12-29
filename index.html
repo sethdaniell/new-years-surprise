@@ -46,19 +46,36 @@
         <h1 id="headline">A new year,<br>in full bloom.</h1>
         <p class="intro">Hadi, here’s to a year full of tulips, color, and all the things you love to create.</p>
 
-        <div class="countdown" role="timer" aria-label="Countdown to the start of 2027">
-          <div class="time-unit"><span id="days" class="number">000</span><span class="unit">days</span></div>
-          <span class="separator" aria-hidden="true">:</span>
-          <div class="time-unit"><span id="hours" class="number">00</span><span class="unit">hours</span></div>
-          <span class="separator" aria-hidden="true">:</span>
-          <div class="time-unit"><span id="minutes" class="number">00</span><span class="unit">minutes</span></div>
-          <span class="separator" aria-hidden="true">:</span>
-          <div class="time-unit"><span id="seconds" class="number">00</span><span class="unit">seconds</span></div>
+        <div class="countdown-state" id="countdown-state">
+          <div class="countdown" role="timer" aria-label="Countdown to the start of 2027">
+            <div class="time-unit"><span id="days" class="number">000</span><span class="unit">days</span></div>
+            <span class="separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span id="hours" class="number">00</span><span class="unit">hours</span></div>
+            <span class="separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span id="minutes" class="number">00</span><span class="unit">minutes</span></div>
+            <span class="separator" aria-hidden="true">:</span>
+            <div class="time-unit"><span id="seconds" class="number">00</span><span class="unit">seconds</span></div>
+          </div>
+
+          <p id="message" class="message">Counting down to midnight, your time.</p>
+          <div class="rule" aria-hidden="true"><span>✧</span></div>
+          <p class="signoff">Until then, save me a little midnight kiss.</p>
         </div>
 
-        <p id="message" class="message">Counting down to midnight, your time.</p>
-        <div class="rule" aria-hidden="true"><span>✧</span></div>
-        <p class="signoff">Until then, save me a little midnight kiss.</p>
+        <section class="reveal-gate" id="reveal-gate" aria-labelledby="gate-headline" hidden>
+          <h2 id="gate-headline">Midnight is here, Hadi.</h2>
+          <p>Your little surprise is ready.</p>
+          <button class="reveal-button" id="reveal-button" type="button">
+            Open your surprise <span aria-hidden="true">→</span>
+          </button>
+        </section>
+
+        <section class="reveal" id="reveal" aria-labelledby="reveal-headline" aria-live="polite" hidden>
+          <p class="reveal-label">✦ &nbsp; YOUR NEW YEAR WISH &nbsp; ✦</p>
+          <h2 id="reveal-headline" tabindex="-1">Happy New Year, Hadi!</h2>
+          <p>May the year ahead bring you all the color, inspiration, and happiness you bring to the world around you. I hope it’s filled with beautiful things to sketch, paint, and dream up—and I can’t wait to make more lovely memories together.</p>
+          <p class="reveal-signoff">Here’s to a year in full bloom, together.</p>
+        </section>
       </section>
       <footer>MADE WITH LOVE &nbsp;·&nbsp; NEW YEAR'S EVE 2026</footer>
     </main>
