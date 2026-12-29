@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#10101b">
-    <meta name="description" content="A little New Year's surprise is waiting.">
-    <title>A New Year Surprise</title>
+    <meta name="theme-color" content="#171226">
+    <meta name="description" content="A little New Year's surprise, made with love and tulips.">
+    <title>A New Year, in Full Bloom</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
@@ -16,9 +16,35 @@
     <main class="page">
       <div class="stars" aria-hidden="true"></div>
       <section class="surprise" aria-labelledby="headline">
-        <div class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> A LITTLE MOMENT FOR US</div>
-        <h1 id="headline">Something lovely<br>is just around the corner.</h1>
-        <p class="intro">The new year is nearly here. I made a little something for you.</p>
+        <svg class="tulip-art" viewBox="0 0 150 140" aria-hidden="true">
+          <defs>
+            <linearGradient id="petal-pink" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#ffd4e9"/>
+              <stop offset="1" stop-color="#d875ae"/>
+            </linearGradient>
+            <linearGradient id="petal-lilac" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#e6c8ff"/>
+              <stop offset="1" stop-color="#9271c8"/>
+            </linearGradient>
+          </defs>
+          <g class="stems">
+            <path d="M44 55c0 25 7 47 17 70M76 40c0 31 0 56-3 85M107 55c-2 24-9 47-20 70"/>
+          </g>
+          <g class="leaves">
+            <path d="M54 91c-18-17-28-12-29-10 8 18 18 24 31 22"/>
+            <path d="M81 99c17-17 29-15 32-12-8 19-17 26-35 25"/>
+            <path d="M66 112c-16-12-24-9-27-6 7 14 15 19 29 18"/>
+          </g>
+          <g class="petals">
+            <path class="tulip tulip-pink" d="M26 51c-2-12 1-22 8-29 1 9 5 15 10 18 4-9 8-15 14-18 4 11 3 21-1 30-7 12-24 12-31-1z"/>
+            <path class="tulip tulip-lilac" d="M57 37c-2-13 2-23 10-31 1 10 4 17 9 21 5-10 10-16 17-19 4 12 2 23-3 32-8 13-25 12-33-3z"/>
+            <path class="tulip tulip-pink" d="M91 52c-1-12 3-21 10-27 1 9 5 15 10 18 4-8 9-14 15-16 3 11 1 21-4 29-8 11-24 10-31-4z"/>
+            <path class="petal-detail" d="M43 32c2 6 3 12 2 18m33-34c1 7 1 13 0 19m32 1c1 6 0 12-2 17"/>
+          </g>
+        </svg>
+        <div class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> FOR MY FAVORITE ARTIST</div>
+        <h1 id="headline">A new year,<br>in full bloom.</h1>
+        <p class="intro">For my beautiful fiancée—here’s to a year full of tulips, color, and all the things you love to create.</p>
 
         <div class="countdown" role="timer" aria-label="Countdown to the start of 2027">
           <div class="time-unit"><span id="days" class="number">000</span><span class="unit">days</span></div>
