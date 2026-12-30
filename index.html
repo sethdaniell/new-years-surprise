@@ -9,74 +9,240 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=individual-audio-toggles">
+    <script src="script.js?v=individual-audio-toggles" defer></script>
   </head>
   <body>
     <main class="page">
       <div class="stars" aria-hidden="true"></div>
-      <section class="surprise" aria-labelledby="headline">
-        <svg class="tulip-art" viewBox="0 0 150 140" aria-hidden="true">
-          <defs>
-            <linearGradient id="petal-pink" x1="0" x2="1" y1="0" y2="1">
-              <stop offset="0" stop-color="#ffd4e9"/>
-              <stop offset="1" stop-color="#d875ae"/>
-            </linearGradient>
-            <linearGradient id="petal-lilac" x1="0" x2="1" y1="0" y2="1">
-              <stop offset="0" stop-color="#e6c8ff"/>
-              <stop offset="1" stop-color="#9271c8"/>
-            </linearGradient>
-          </defs>
-          <g class="stems">
-            <path d="M44 55c0 25 7 47 17 70M76 40c0 31 0 56-3 85M107 55c-2 24-9 47-20 70"/>
-          </g>
-          <g class="leaves">
-            <path d="M54 91c-18-17-28-12-29-10 8 18 18 24 31 22"/>
-            <path d="M81 99c17-17 29-15 32-12-8 19-17 26-35 25"/>
-            <path d="M66 112c-16-12-24-9-27-6 7 14 15 19 29 18"/>
-          </g>
-          <g class="petals">
-            <path class="tulip tulip-pink" d="M26 51c-2-12 1-22 8-29 1 9 5 15 10 18 4-9 8-15 14-18 4 11 3 21-1 30-7 12-24 12-31-1z"/>
-            <path class="tulip tulip-lilac" d="M57 37c-2-13 2-23 10-31 1 10 4 17 9 21 5-10 10-16 17-19 4 12 2 23-3 32-8 13-25 12-33-3z"/>
-            <path class="tulip tulip-pink" d="M91 52c-1-12 3-21 10-27 1 9 5 15 10 18 4-8 9-14 15-16 3 11 1 21-4 29-8 11-24 10-31-4z"/>
-            <path class="petal-detail" d="M43 32c2 6 3 12 2 18m33-34c1 7 1 13 0 19m32 1c1 6 0 12-2 17"/>
-          </g>
-        </svg>
-        <div class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> FOR HADI, MY FAVORITE ARTIST</div>
-        <h1 id="headline">A new year,<br>in full bloom.</h1>
-        <p class="intro">Hadi, here’s to a year full of tulips, color, and all the things you love to create.</p>
+      <nav class="section-nav" aria-label="Main navigation">
+        <a href="#home" data-view-link="home" aria-current="page">Home</a>
+        <a href="#my-letter" data-view-link="my-letter">My Letter</a>
+        <a href="#little-notes" data-view-link="little-notes">Little Notes</a>
+        <a href="#reasons" data-view-link="reasons">Reasons &amp; Reassurance</a>
+      </nav>
+      <div class="surprise">
+        <section class="page-view is-active" id="home-view" data-page-view="home" aria-labelledby="headline">
+          <svg class="tulip-art" viewBox="0 0 150 140" aria-hidden="true">
+            <defs>
+              <linearGradient id="petal-pink" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#ffd4e9"/>
+                <stop offset="1" stop-color="#d875ae"/>
+              </linearGradient>
+              <linearGradient id="petal-lilac" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#e6c8ff"/>
+                <stop offset="1" stop-color="#9271c8"/>
+              </linearGradient>
+            </defs>
+            <g class="stems">
+              <path d="M44 55c0 25 7 47 17 70M76 40c0 31 0 56-3 85M107 55c-2 24-9 47-20 70"/>
+            </g>
+            <g class="leaves">
+              <path d="M54 91c-18-17-28-12-29-10 8 18 18 24 31 22"/>
+              <path d="M81 99c17-17 29-15 32-12-8 19-17 26-35 25"/>
+              <path d="M66 112c-16-12-24-9-27-6 7 14 15 19 29 18"/>
+            </g>
+            <g class="petals">
+              <path class="tulip tulip-pink" d="M26 51c-2-12 1-22 8-29 1 9 5 15 10 18 4-9 8-15 14-18 4 11 3 21-1 30-7 12-24 12-31-1z"/>
+              <path class="tulip tulip-lilac" d="M57 37c-2-13 2-23 10-31 1 10 4 17 9 21 5-10 10-16 17-19 4 12 2 23-3 32-8 13-25 12-33-3z"/>
+              <path class="tulip tulip-pink" d="M91 52c-1-12 3-21 10-27 1 9 5 15 10 18 4-8 9-14 15-16 3 11 1 21-4 29-8 11-24 10-31-4z"/>
+              <path class="petal-detail" d="M43 32c2 6 3 12 2 18m33-34c1 7 1 13 0 19m32 1c1 6 0 12-2 17"/>
+            </g>
+          </svg>
+          <div class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> FOR HADI, MY FAVORITE ARTIST</div>
+          <h1 id="headline" data-view-heading tabindex="-1">A new year,<br>in full bloom.</h1>
+          <p class="intro">Hadi, here’s to a year full of tulips, color, and all the things you love to create.</p>
 
-        <div class="countdown-state" id="countdown-state">
-          <div class="countdown" role="timer" aria-label="Countdown to the start of 2027">
-            <div class="time-unit"><span id="days" class="number">000</span><span class="unit">days</span></div>
-            <span class="separator" aria-hidden="true">:</span>
-            <div class="time-unit"><span id="hours" class="number">00</span><span class="unit">hours</span></div>
-            <span class="separator" aria-hidden="true">:</span>
-            <div class="time-unit"><span id="minutes" class="number">00</span><span class="unit">minutes</span></div>
-            <span class="separator" aria-hidden="true">:</span>
-            <div class="time-unit"><span id="seconds" class="number">00</span><span class="unit">seconds</span></div>
+          <div class="countdown-state" id="countdown-state">
+            <div class="countdown" role="timer" aria-label="Countdown to the start of 2027">
+              <div class="time-unit"><span id="days" class="number">000</span><span class="unit">days</span></div>
+              <span class="separator" aria-hidden="true">:</span>
+              <div class="time-unit"><span id="hours" class="number">00</span><span class="unit">hours</span></div>
+              <span class="separator" aria-hidden="true">:</span>
+              <div class="time-unit"><span id="minutes" class="number">00</span><span class="unit">minutes</span></div>
+              <span class="separator" aria-hidden="true">:</span>
+              <div class="time-unit"><span id="seconds" class="number">00</span><span class="unit">seconds</span></div>
+            </div>
+
+            <p id="message" class="message">Counting down to midnight, your time.</p>
+            <div class="rule" aria-hidden="true"><span>✧</span></div>
+            <p class="signoff">Until then, save me a little midnight kiss.</p>
           </div>
 
-          <p id="message" class="message">Counting down to midnight, your time.</p>
-          <div class="rule" aria-hidden="true"><span>✧</span></div>
-          <p class="signoff">Until then, save me a little midnight kiss.</p>
-        </div>
-
-        <section class="reveal-gate" id="reveal-gate" aria-labelledby="gate-headline" hidden>
-          <h2 id="gate-headline">Midnight is here, Hadi.</h2>
-          <p>Your little surprise is ready.</p>
-          <button class="reveal-button" id="reveal-button" type="button">
-            Open your surprise <span aria-hidden="true">→</span>
-          </button>
+          <section class="reveal-gate" id="reveal-gate" aria-labelledby="gate-headline" hidden>
+            <h2 id="gate-headline">Midnight is here, Hadi.</h2>
+            <p>Your New Year letter is ready.</p>
+            <button class="reveal-button" id="reveal-button" type="button">Open your New Year letter 🩵</button>
+          </section>
         </section>
 
-        <section class="reveal" id="reveal" aria-labelledby="reveal-headline" aria-live="polite" hidden>
-          <p class="reveal-label">✦ &nbsp; YOUR NEW YEAR WISH &nbsp; ✦</p>
-          <h2 id="reveal-headline" tabindex="-1">Happy New Year, Hadi!</h2>
-          <p>May the year ahead bring you all the color, inspiration, and happiness you bring to the world around you. I hope it’s filled with beautiful things to sketch, paint, and dream up—and I can’t wait to make more lovely memories together.</p>
-          <p class="reveal-signoff">Here’s to a year in full bloom, together.</p>
+        <section class="page-view" id="letter-view" data-page-view="my-letter" aria-label="My Letter" hidden>
+          <section class="letter-locked reveal-gate" id="letter-locked" aria-labelledby="letter-page-heading">
+            <p class="reveal-label">✦ &nbsp; A LETTER FOR YOU &nbsp; ✦</p>
+            <h1 class="view-heading" id="letter-page-heading" data-view-heading tabindex="-1">My Letter</h1>
+            <p id="letter-locked-message">Your New Year letter will be ready at midnight, your time.</p>
+            <button class="reveal-button" id="letter-open-button" type="button" hidden>Open your New Year letter 🩵</button>
+            <a class="back-link" href="#home" data-view-link="home">Back to Home</a>
+          </section>
+          <article class="reveal" id="reveal" aria-labelledby="reveal-headline" aria-live="polite" hidden>
+            <p class="reveal-label">✦ &nbsp; A LETTER FOR YOU &nbsp; ✦</p>
+            <h2 id="reveal-headline" tabindex="-1">Happy New Year, my gorgeous Hadi 🩵</h2>
+            <p>Another year begins, and the first thing on my heart is how grateful I am that I get to love you. I wish I could be there beside you tonight, holding you close and welcoming the new year together. The miles between us can make me miss you so much, but they could never make you feel far from my heart.</p>
+            <p>You make my days brighter just by being you, baby. I hope this year brings you beautiful things, big dreams, little joys, and all the love you give so freely back to you. I’ll be cheering for you, missing you, and loving you through every moment until I can see your beautiful face again.</p>
+            <p>Here’s to another year of us, and to the day we get to celebrate side by side. I love you more than I can fit into a message. Happy New Year, my beautiful girl 🩵✨</p>
+          </article>
         </section>
-      </section>
+
+        <section class="page-view" id="notes-view" data-page-view="little-notes" aria-labelledby="notes-heading" hidden>
+          <h1 class="view-heading" id="notes-heading" data-view-heading tabindex="-1">Little Notes</h1>
+          <section class="miss-you-note note-card" aria-labelledby="miss-you-heading">
+            <p class="miss-you-label">✦ &nbsp; A LITTLE NOTE FOR LATER &nbsp; ✦</p>
+            <button class="miss-you-button" id="miss-you-button" type="button" aria-controls="miss-you-content" aria-expanded="false">Open when you miss me 🩵</button>
+            <div class="miss-you-content" id="miss-you-content" hidden>
+              <img class="miss-you-photo" src="assets/hadi-miss-you.jpg" alt="A close-up of hands together" decoding="async">
+              <p class="miss-you-greeting">For the moments you miss me, my beautiful Hadi 🩵</p>
+              <p>I miss you too—more than a little, and probably more than I know how to say. Even from far away, you’re part of my everyday: in the little things I wish I could tell you in person, and in all the moments I imagine us sharing when we’re together again.</p>
+              <p>Until then, keep this close: you’re loved, you’re missed, and you’re always with me in my heart. I can’t wait to see you again, baby. 🩵</p>
+            </div>
+          </section>
+          <div class="voice-note-reveal note-card">
+            <p class="miss-you-label">✦ &nbsp; A LITTLE NOTE FROM ME &nbsp; ✦</p>
+            <button class="voice-note-button" id="voice-note-button" type="button" aria-controls="voice-note-cards" aria-expanded="false">Hear something from me 🩵</button>
+          </div>
+          <div class="voice-note-cards" id="voice-note-cards" hidden>
+            <section class="voice-note note-card" aria-labelledby="voice-note-one-heading">
+              <h2 class="voice-note-title" id="voice-note-one-heading">A little message for you 🩵</h2>
+              <button class="voice-message-button" type="button" aria-controls="voice-note-one-player" aria-expanded="false" data-play-label="Play this message 🩵" data-hide-label="Hide this message 🩵">Play this message 🩵</button>
+              <audio class="voice-note-player" id="voice-note-one-player" controls preload="metadata" aria-label="Play A little message for you" hidden>
+                <source src="assets/audio/a-little-message-for-you.mp3" type="audio/mpeg">
+              </audio>
+              <p class="voice-note-placeholder" aria-live="polite">
+                Your voice message will appear here. Add this file:
+                <code>assets/audio/a-little-message-for-you.mp3</code>
+              </p>
+            </section>
+            <section class="voice-note note-card" aria-labelledby="voice-note-two-heading">
+              <h2 class="voice-note-title" id="voice-note-two-heading">One more thing I wanted to say ✨</h2>
+              <button class="voice-message-button" type="button" aria-controls="voice-note-two-player" aria-expanded="false" data-play-label="Play this one too ✨" data-hide-label="Hide this one ✨">Play this one too ✨</button>
+              <audio class="voice-note-player" id="voice-note-two-player" controls preload="metadata" aria-label="Play One more thing I wanted to say" hidden>
+                <source src="assets/audio/one-more-thing-i-wanted-to-say.m4a" type="audio/mp4">
+                <source src="assets/audio/one-more-thing-i-wanted-to-say.mp3" type="audio/mpeg">
+              </audio>
+              <p class="voice-note-placeholder" aria-live="polite">
+                Your voice message will appear here. Add this file:
+                <code>assets/audio/one-more-thing-i-wanted-to-say.m4a</code>
+              </p>
+            </section>
+          </div>
+
+          <section class="memories-section" aria-labelledby="memories-heading">
+            <p class="section-eyebrow">✦ &nbsp; MEMORIES I TREASURE &nbsp; ✦</p>
+            <h2 class="memories-heading" id="memories-heading">Little moments I keep close 🩵</h2>
+            <div class="memory-grid">
+              <article class="memory-card">
+                <h3 id="memory-title-first-project">That first little project</h3>
+                <button class="memory-toggle" id="memory-toggle-first-project" type="button" aria-controls="memory-detail-first-project" aria-expanded="false" aria-label="Open memory: That first little project">Open this memory 🩵</button>
+                <div class="memory-detail" id="memory-detail-first-project" hidden>
+                  <figure class="memory-photo">
+                    <img class="memory-photo-image" src="assets/memories/first-little-project.jpg" alt="A photo from our first DIY project" decoding="async" hidden>
+                    <div class="memory-photo-placeholder" role="img" aria-label="Photo coming soon. Add assets/memories/first-little-project.jpg">
+                      <span class="memory-photo-sparkle" aria-hidden="true">✧</span>
+                      <strong>Photo coming soon</strong>
+                      <code>assets/memories/first-little-project.jpg</code>
+                    </div>
+                  </figure>
+                  <p>I still smile when I think about our first DIY. We were making it together, figuring things out as we went, and somehow that made it even more special. It wasn’t just about what we made—it was getting to share that little creative moment with you. I love that it became one of the first things that felt like ours.</p>
+                </div>
+              </article>
+
+              <article class="memory-card">
+                <h3 id="memory-title-finally-together">Finally together</h3>
+                <button class="memory-toggle" id="memory-toggle-finally-together" type="button" aria-controls="memory-detail-finally-together" aria-expanded="false" aria-label="Open memory: Finally together">Open this memory 🩵</button>
+                <div class="memory-detail" id="memory-detail-finally-together" hidden>
+                  <figure class="memory-photo">
+                    <img class="memory-photo-image" src="assets/memories/finally-together.jpg" alt="A photo from the first time we were together in person" decoding="async" hidden>
+                    <div class="memory-photo-placeholder" role="img" aria-label="Photo coming soon. Add assets/memories/finally-together.jpg">
+                      <span class="memory-photo-sparkle" aria-hidden="true">✧</span>
+                      <strong>Photo coming soon</strong>
+                      <code>assets/memories/finally-together.jpg</code>
+                    </div>
+                  </figure>
+                  <p>Seeing you in person for the first time is a memory I’ll always keep close. I remember how nervous and excited I felt, and how even the smallest moments seemed huge because we were finally together. When I held you close by your waist, I felt so happy and completely in the moment. I wanted to remember every detail of being right there with you.</p>
+                </div>
+              </article>
+
+              <article class="memory-card">
+                <h3 id="memory-title-handmade-surprises">Your little handmade surprises</h3>
+                <button class="memory-toggle" id="memory-toggle-handmade-surprises" type="button" aria-controls="memory-detail-handmade-surprises" aria-expanded="false" aria-label="Open memory: Your little handmade surprises">Open this memory 🩵</button>
+                <div class="memory-detail" id="memory-detail-handmade-surprises" hidden>
+                  <figure class="memory-photo">
+                    <img class="memory-photo-image" src="assets/memories/handmade-surprises.jpg" alt="A photo of one of your handmade surprises" decoding="async" hidden>
+                    <div class="memory-photo-placeholder" role="img" aria-label="Photo coming soon. Add assets/memories/handmade-surprises.jpg">
+                      <span class="memory-photo-sparkle" aria-hidden="true">✧</span>
+                      <strong>Photo coming soon</strong>
+                      <code>assets/memories/handmade-surprises.jpg</code>
+                    </div>
+                  </figure>
+                  <p>Every time you make something for me, I can feel the care you put into it. Your DIYs are so thoughtful and beautiful, and knowing you made them especially for me makes each one feel priceless. I love getting to keep a little piece of your creativity with me, and I’ll treasure every one of them because they came from you.</p>
+                </div>
+              </article>
+
+              <article class="memory-card">
+                <h3 id="memory-title-random-snaps">Your random little snaps</h3>
+                <button class="memory-toggle" id="memory-toggle-random-snaps" type="button" aria-controls="memory-detail-random-snaps" aria-expanded="false" aria-label="Open memory: Your random little snaps">Open this memory 🩵</button>
+                <div class="memory-detail" id="memory-detail-random-snaps" hidden>
+                  <figure class="memory-photo">
+                    <img class="memory-photo-image" src="assets/memories/random-little-snaps.jpg" alt="A favorite photo from one of your random snaps" decoding="async" hidden>
+                    <div class="memory-photo-placeholder" role="img" aria-label="Photo coming soon. Add assets/memories/random-little-snaps.jpg">
+                      <span class="memory-photo-sparkle" aria-hidden="true">✧</span>
+                      <strong>Photo coming soon</strong>
+                      <code>assets/memories/random-little-snaps.jpg</code>
+                    </div>
+                  </figure>
+                  <p>I love when one of your random snaps pops up in my day. They can be such a small thing, but they make the distance feel a little less big and remind me that I get to share these ordinary moments with you. Seeing your face always makes me smile, and I usually end up wishing I could be there with you instead of just looking at my screen.</p>
+                </div>
+              </article>
+
+              <article class="memory-card">
+                <h3 id="memory-title-first-kiss">Our first kiss</h3>
+                <button class="memory-toggle" id="memory-toggle-first-kiss" type="button" aria-controls="memory-detail-first-kiss" aria-expanded="false" aria-label="Open memory: Our first kiss">Open this memory 🩵</button>
+                <div class="memory-detail" id="memory-detail-first-kiss" hidden>
+                  <p>I still remember our first kiss so clearly. After all the excitement and nerves of finally being together, that quiet little moment felt so special. I remember how close I felt to you, and how I wished I could pause time and stay there with you a little longer. It’s one of those memories that still makes me feel warm whenever it comes back to me.</p>
+                </div>
+              </article>
+
+              <article class="memory-card">
+                <h3 id="memory-title-talks">The talks that bring us closer</h3>
+                <button class="memory-toggle" id="memory-toggle-talks" type="button" aria-controls="memory-detail-talks" aria-expanded="false" aria-label="Open memory: The talks that bring us closer">Open this memory 🩵</button>
+                <div class="memory-detail" id="memory-detail-talks" hidden>
+                  <p>Some of my favorite moments with you happen when we start talking about the things that really matter. I love how we make space for each other, listen with care, and keep trying to understand what’s on the other person’s heart. Even with all the miles between us, those talks make me feel close to you, understood by you, and grateful that I can share so much of myself with you.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <section class="page-view" id="reasons-view" data-page-view="reasons" aria-labelledby="reasons-page-heading" hidden>
+          <h1 class="view-heading" id="reasons-page-heading" data-view-heading tabindex="-1">Reasons &amp; Reassurance</h1>
+          <section class="reasons-section" aria-labelledby="reasons-heading">
+            <p class="section-eyebrow">✦ &nbsp; LITTLE THINGS I ADORE ABOUT YOU &nbsp; ✦</p>
+            <h2 id="reasons-heading">Reasons I love you</h2>
+            <button class="message-prompt-button" id="love-reason-button" type="button" aria-controls="love-reason-message">
+              Tell me something you love about me 🩵
+            </button>
+            <p class="message-prompt" id="love-reason-message" aria-live="polite" aria-atomic="true" hidden></p>
+          </section>
+
+          <section class="reassurance-section" aria-labelledby="reassurance-heading">
+            <p class="section-eyebrow">✦ &nbsp; FOR ANY KIND OF DAY &nbsp; ✦</p>
+            <h2 id="reassurance-heading">A little reassurance</h2>
+            <button class="message-prompt-button" id="reassurance-button" type="button" aria-controls="reassurance-message">
+              Remind me, baby 🩵
+            </button>
+            <p class="message-prompt" id="reassurance-message" aria-live="polite" aria-atomic="true" hidden></p>
+          </section>
+        </section>
+      </div>
       <footer>MADE WITH LOVE &nbsp;·&nbsp; NEW YEAR'S EVE 2026</footer>
     </main>
   </body>
