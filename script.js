@@ -236,12 +236,15 @@ document.querySelectorAll(".voice-message-button").forEach((button) => {
 });
 
 document.querySelectorAll(".memory-photo-image").forEach((image) => {
+  const photo = image.closest(".memory-photo");
   const placeholder = image.nextElementSibling;
   const showImage = () => {
+    photo.classList.add("has-photo");
     image.hidden = false;
     placeholder.hidden = true;
   };
   const showPlaceholder = () => {
+    photo.classList.remove("has-photo");
     image.hidden = true;
     placeholder.hidden = false;
   };

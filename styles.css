@@ -660,6 +660,15 @@ h1 {
   object-fit: cover;
 }
 
+.memory-photo.has-photo {
+  aspect-ratio: auto;
+}
+
+.memory-photo.has-photo .memory-photo-image {
+  height: auto;
+  object-fit: contain;
+}
+
 .memory-photo-image[hidden] {
   display: none;
 }
