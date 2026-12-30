@@ -24,6 +24,7 @@ const loveReasonMessage = document.querySelector("#love-reason-message");
 const reassuranceButton = document.querySelector("#reassurance-button");
 const reassuranceMessage = document.querySelector("#reassurance-message");
 const surprise = document.querySelector(".surprise");
+const sectionNav = document.querySelector(".section-nav");
 const pageViews = [...document.querySelectorAll("[data-page-view]")];
 const viewLinks = [...document.querySelectorAll("[data-view-link]")];
 const navLinks = [...document.querySelectorAll(".section-nav [data-view-link]")];
@@ -76,11 +77,21 @@ const reassuranceMessages = [
 
 function finishCountdown() {
   if (countdownEnded) return;
+  countdownEnded = true;
   countdownState.hidden = true;
   revealGate.hidden = false;
   letterLockedMessage.textContent = "Your New Year letter is ready, Hadi.";
   letterOpenButton.hidden = false;
-  countdownEnded = true;
+  navLinks.forEach((link) => {
+    if (link.dataset.viewLink === "little-notes" || link.dataset.viewLink === "reasons") {
+      link.hidden = false;
+    }
+  });
+  sectionNav.classList.remove("is-countdown-locked");
+}
+
+function isViewLocked(name) {
+  return !countdownEnded && (name === "little-notes" || name === "reasons");
 }
 
 function updateCountdown() {
@@ -99,12 +110,13 @@ function updateCountdown() {
 
 function getViewFromHash() {
   const requestedView = window.location.hash.slice(1);
-  return pageViews.some((view) => view.dataset.pageView === requestedView)
+  return pageViews.some((view) => view.dataset.pageView === requestedView) && !isViewLocked(requestedView)
     ? requestedView
     : "home";
 }
 
 function showView(name, { focusHeading = false } = {}) {
+  if (isViewLocked(name)) name = "home";
   const nextView = pageViews.find((view) => view.dataset.pageView === name);
   if (!nextView) return;
 
@@ -139,6 +151,7 @@ function showView(name, { focusHeading = false } = {}) {
 }
 
 function navigateToView(name, { focusHeading = true } = {}) {
+  if (isViewLocked(name)) name = "home";
   const nextHash = `#${name}`;
   if (window.location.hash !== nextHash) {
     window.history.pushState({ view: name }, "", nextHash);

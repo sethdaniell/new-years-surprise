@@ -9,17 +9,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=individual-audio-toggles">
-    <script src="script.js?v=individual-audio-toggles" defer></script>
+    <link rel="stylesheet" href="styles.css?v=countdown-section-gate">
+    <script src="script.js?v=countdown-section-gate" defer></script>
   </head>
   <body>
     <main class="page">
       <div class="stars" aria-hidden="true"></div>
-      <nav class="section-nav" aria-label="Main navigation">
+      <nav class="section-nav is-countdown-locked" aria-label="Main navigation">
         <a href="#home" data-view-link="home" aria-current="page">Home</a>
         <a href="#my-letter" data-view-link="my-letter">My Letter</a>
-        <a href="#little-notes" data-view-link="little-notes">Little Notes</a>
-        <a href="#reasons" data-view-link="reasons">Reasons &amp; Reassurance</a>
+        <a href="#little-notes" data-view-link="little-notes" hidden>Little Notes</a>
+        <a href="#reasons" data-view-link="reasons" hidden>Reasons &amp; Reassurance</a>
       </nav>
       <div class="surprise">
         <section class="page-view is-active" id="home-view" data-page-view="home" aria-labelledby="headline">

@@ -72,6 +72,14 @@ body {
   backdrop-filter: blur(14px);
 }
 
+.section-nav.is-countdown-locked {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.section-nav a[hidden] {
+  display: none;
+}
+
 .section-nav a {
   display: flex;
   min-width: 0;
