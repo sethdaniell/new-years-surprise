@@ -24,7 +24,10 @@ const loveReasonMessage = document.querySelector("#love-reason-message");
 const reassuranceButton = document.querySelector("#reassurance-button");
 const reassuranceMessage = document.querySelector("#reassurance-message");
 const surprise = document.querySelector(".surprise");
-const sectionNav = document.querySelector(".section-nav");
+const notesLocked = document.querySelector("#notes-locked");
+const notesContent = document.querySelector("#notes-content");
+const reasonsLocked = document.querySelector("#reasons-locked");
+const reasonsContent = document.querySelector("#reasons-content");
 const pageViews = [...document.querySelectorAll("[data-page-view]")];
 const viewLinks = [...document.querySelectorAll("[data-view-link]")];
 const navLinks = [...document.querySelectorAll(".section-nav [data-view-link]")];
@@ -82,16 +85,10 @@ function finishCountdown() {
   revealGate.hidden = false;
   letterLockedMessage.textContent = "Your New Year letter is ready, Hadi.";
   letterOpenButton.hidden = false;
-  navLinks.forEach((link) => {
-    if (link.dataset.viewLink === "little-notes" || link.dataset.viewLink === "reasons") {
-      link.hidden = false;
-    }
-  });
-  sectionNav.classList.remove("is-countdown-locked");
-}
-
-function isViewLocked(name) {
-  return !countdownEnded && (name === "little-notes" || name === "reasons");
+  notesLocked.hidden = true;
+  notesContent.hidden = false;
+  reasonsLocked.hidden = true;
+  reasonsContent.hidden = false;
 }
 
 function updateCountdown() {
@@ -110,13 +107,12 @@ function updateCountdown() {
 
 function getViewFromHash() {
   const requestedView = window.location.hash.slice(1);
-  return pageViews.some((view) => view.dataset.pageView === requestedView) && !isViewLocked(requestedView)
+  return pageViews.some((view) => view.dataset.pageView === requestedView)
     ? requestedView
     : "home";
 }
 
 function showView(name, { focusHeading = false } = {}) {
-  if (isViewLocked(name)) name = "home";
   const nextView = pageViews.find((view) => view.dataset.pageView === name);
   if (!nextView) return;
 
@@ -144,14 +140,17 @@ function showView(name, { focusHeading = false } = {}) {
   if (focusHeading) {
     const heading = name === "my-letter" && letterOpened
       ? revealHeadline
-      : nextView.querySelector("[data-view-heading]");
+      : name === "little-notes"
+        ? (countdownEnded ? notesContent : notesLocked).querySelector("[data-view-heading]")
+        : name === "reasons"
+          ? (countdownEnded ? reasonsContent : reasonsLocked).querySelector("[data-view-heading]")
+          : nextView.querySelector("[data-view-heading]");
     window.scrollTo({ top: 0, behavior: "auto" });
     heading?.focus({ preventScroll: true });
   }
 }
 
 function navigateToView(name, { focusHeading = true } = {}) {
-  if (isViewLocked(name)) name = "home";
   const nextHash = `#${name}`;
   if (window.location.hash !== nextHash) {
     window.history.pushState({ view: name }, "", nextHash);

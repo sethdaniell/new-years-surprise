@@ -9,17 +9,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=countdown-section-gate">
-    <script src="script.js?v=countdown-section-gate" defer></script>
+    <link rel="stylesheet" href="styles.css?v=section-lock-screens">
+    <script src="script.js?v=section-lock-screens" defer></script>
   </head>
   <body>
     <main class="page">
       <div class="stars" aria-hidden="true"></div>
-      <nav class="section-nav is-countdown-locked" aria-label="Main navigation">
+      <nav class="section-nav" aria-label="Main navigation">
         <a href="#home" data-view-link="home" aria-current="page">Home</a>
         <a href="#my-letter" data-view-link="my-letter">My Letter</a>
-        <a href="#little-notes" data-view-link="little-notes" hidden>Little Notes</a>
-        <a href="#reasons" data-view-link="reasons" hidden>Reasons &amp; Reassurance</a>
+        <a href="#little-notes" data-view-link="little-notes">Little Notes</a>
+        <a href="#reasons" data-view-link="reasons">Reasons &amp; Reassurance</a>
       </nav>
       <div class="surprise">
         <section class="page-view is-active" id="home-view" data-page-view="home" aria-labelledby="headline">
@@ -93,7 +93,14 @@
           </article>
         </section>
 
-        <section class="page-view" id="notes-view" data-page-view="little-notes" aria-labelledby="notes-heading" hidden>
+        <section class="page-view" id="notes-view" data-page-view="little-notes" aria-label="Little Notes" hidden>
+          <section class="page-locked reveal-gate" id="notes-locked" aria-labelledby="notes-locked-heading">
+            <p class="reveal-label">✦ &nbsp; LITTLE NOTES FOR YOU &nbsp; ✦</p>
+            <h1 class="view-heading" id="notes-locked-heading" data-view-heading tabindex="-1">Little Notes</h1>
+            <p>These little notes will be ready at midnight, your time.</p>
+            <a class="back-link" href="#home" data-view-link="home">Back to Home</a>
+          </section>
+          <div id="notes-content" hidden>
           <h1 class="view-heading" id="notes-heading" data-view-heading tabindex="-1">Little Notes</h1>
           <section class="miss-you-note note-card" aria-labelledby="miss-you-heading">
             <p class="miss-you-label">✦ &nbsp; A LITTLE NOTE FOR LATER &nbsp; ✦</p>
@@ -220,9 +227,17 @@
               </article>
             </div>
           </section>
+          </div>
         </section>
 
-        <section class="page-view" id="reasons-view" data-page-view="reasons" aria-labelledby="reasons-page-heading" hidden>
+        <section class="page-view" id="reasons-view" data-page-view="reasons" aria-label="Reasons &amp; Reassurance" hidden>
+          <section class="page-locked reveal-gate" id="reasons-locked" aria-labelledby="reasons-locked-heading">
+            <p class="reveal-label">✦ &nbsp; A LITTLE REMINDER FOR YOU &nbsp; ✦</p>
+            <h1 class="view-heading" id="reasons-locked-heading" data-view-heading tabindex="-1">Reasons &amp; Reassurance</h1>
+            <p>A few reminders of how loved you are will be ready at midnight, your time.</p>
+            <a class="back-link" href="#home" data-view-link="home">Back to Home</a>
+          </section>
+          <div id="reasons-content" hidden>
           <h1 class="view-heading" id="reasons-page-heading" data-view-heading tabindex="-1">Reasons &amp; Reassurance</h1>
           <section class="reasons-section" aria-labelledby="reasons-heading">
             <p class="section-eyebrow">✦ &nbsp; LITTLE THINGS I ADORE ABOUT YOU &nbsp; ✦</p>
@@ -241,6 +256,7 @@
             </button>
             <p class="message-prompt" id="reassurance-message" aria-live="polite" aria-atomic="true" hidden></p>
           </section>
+          </div>
         </section>
       </div>
       <footer>MADE WITH LOVE &nbsp;·&nbsp; NEW YEAR'S EVE 2026</footer>
